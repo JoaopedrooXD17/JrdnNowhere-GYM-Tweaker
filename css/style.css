@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;b
 :focus-visible{outline:2px solid var(--neon)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.name span{display:inline-block;background:linear-gradient(90deg,#ff3b4e,#ff8a3d,#ff2e88,#ff6b7a,#ff3b4e);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.name span{display:inline-block;background:linear-gradient(90deg,#FF1744,#FF5252,#B00020,#FF5252,#FF1744);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:300% 0}}
 .hero{box-shadow:0 0 28px #ff3b4e40;background:radial-gradient(circle at top right,#450f17,var(--card) 65%)}
 .letter{text-shadow:0 0 30px #ff3b4e99}
