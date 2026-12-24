@@ -2,12 +2,6 @@
 
 Diário de musculação com rotação automática A → B → C. HTML, CSS e JavaScript puros, sem build.
 
-## Publicar no GitHub Pages
-1. Crie um repositório (público, no plano gratuito).
-2. **Add file → Upload files** e arraste o **conteúdo** da pasta `academia` (o `index.html` deve ficar na raiz). Faça o commit.
-3. **Settings → Pages → Deploy from a branch**, branch `main`, pasta `/ (root)`, **Save**.
-4. Aguarde alguns minutos e abra `https://SEU-USUARIO.github.io/NOME-DO-REPO/`.
-
 ## Instalar no iPhone
 Abra o endereço no **Safari**, toque em **Compartilhar → Adicionar à Tela de Início**.
 Instale **antes** de começar a registrar: o app instalado e o Safari podem guardar dados separados.
